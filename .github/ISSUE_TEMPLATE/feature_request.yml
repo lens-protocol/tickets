@@ -1,0 +1,40 @@
+name: Feature request
+description: Suggest a new capability or improvement for the Lens API
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. We're most interested in the **use case** — the underlying thing you're trying to do — since that often unlocks better solutions than a specific proposed API.
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: What are you trying to do?
+      description: Describe the use case, not the solution. What does your app or user need to accomplish?
+    validations:
+      required: true
+
+  - type: textarea
+    id: current_workaround
+    attributes:
+      label: Current workaround
+      description: How are you handling this today, if at all? What's painful about it?
+    validations:
+      required: false
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach (optional)
+      description: If you have a specific API shape or behavior in mind, sketch it here. Skip if you're not sure.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Links, similar APIs in other systems, related issues, etc.
+    validations:
+      required: false

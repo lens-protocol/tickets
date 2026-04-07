@@ -1,0 +1,67 @@
+name: Bug report
+description: Report a bug or unexpected behavior in the Lens API
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. The more detail you can give us, the faster we can act on it.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: A short description of what went wrong.
+      placeholder: e.g. POST /v2/posts returns 500 when content contains a long URL
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include the endpoint, request payload, query, or whatever it takes to hit the issue. A `curl` command is ideal.
+      render: bash
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include the response body, status code, and any error messages.
+    validations:
+      required: true
+
+  - type: input
+    id: timestamp
+    attributes:
+      label: Timestamp / request ID
+      description: When did this happen (UTC), and any request or trace ID you have.
+      placeholder: e.g. 2026-04-08 14:32 UTC, req_abc123
+    validations:
+      required: false
+
+  - type: input
+    id: environment
+    attributes:
+      label: SDK / client version
+      description: Which SDK or client are you using, and what version?
+      placeholder: e.g. @lens-protocol/client 2.3.1
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Anything else that might help — screenshots, related issues, suspected cause, etc.
+    validations:
+      required: false
